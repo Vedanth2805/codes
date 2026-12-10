@@ -1,3 +1,10 @@
+docker pull anilkumarabh/abh-json:1.0
+
+docker rm -f devops-api
+
+docker run -d --name devops-api -p 4000:3000 anilkumarabh/abh-json:1.0
+
+
 1. POST: create a post
 POST http://localhost:4000/posts
 Body:
